@@ -1,0 +1,120 @@
+/* General Styling */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f9f6ff;
+}
+
+h2, h3 {
+  color: #2c003e;
+}
+
+/* The main container for the page content */
+.app-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* Header Style */
+.attendify-header {
+  text-align: center;
+  font-size: 32px;
+  color: #4b0082;
+  margin-bottom: 20px;
+}
+
+/* Card Style (used for sections like Add Class, Student List) */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  text-align: center; /* Keep things centered like your old UI */
+}
+
+/* Inputs */
+input, select {
+  padding: 10px;
+  margin: 8px 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 250px; /* Fixed width to match your old look */
+}
+
+/* Buttons */
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Specific Button Colors */
+.btn-delete {
+  background-color: crimson;
+}
+.btn-delete:hover {
+  background-color: #a50e28;
+}
+
+.present {
+  background-color: green;
+}
+.absent {
+  background-color: red;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #f3e5ff;
+  color: #4b0082;
+}
+
+/* Navigation Bar (Custom to match your theme) */
+.custom-nav {
+  background-color: #4b0082; /* Match header color */
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.custom-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+.custom-nav a:hover, .custom-nav a.active {
+  color: #e6ccff;
+  border-bottom: 2px solid #e6ccff;
+}
