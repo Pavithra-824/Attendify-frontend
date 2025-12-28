@@ -1,16 +1,66 @@
-# React + Vite
+# 📚 Attendify - Student Attendance System (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Attendify is a modern, full-stack web application designed to streamline the daily attendance tracking process for educational institutions. This repository contains the **React frontend**, which connects to a **Spring Boot backend** to provide real-time data visualization and management.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎥 Project Demo
 
-## React Compiler
+https://github.com/user-attachments/assets/81dd2fc0-dca7-4b41-9a8f-3acbac3dab3b
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Key Features
 
-## Expanding the ESLint configuration
+* **📊 Interactive Dashboard:** View real-time attendance summaries (Present vs. Absent counts) for any selected class and date.
+* **📂 Bulk Student Import:** Seamlessly upload Excel (`.xlsx`) files to add hundreds of students instantly (powered by Apache POI on the backend).
+* **📅 Smart Attendance Marking:** Simple one-click buttons to mark students Present or Absent with immediate visual feedback (Green/Red indicators).
+* **⚡ Fast & Responsive:** Built with **Vite** for lightning-fast reloading and optimized performance.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+* **Frontend Framework:** React.js (Hooks, Functional Components)
+* **Build Tool:** Vite
+* **HTTP Client:** Axios (for REST API communication)
+* **Styling:** CSS3 (Flexbox & Grid layouts)
+* **Routing:** React Router
+
+## 🚀 Getting Started
+
+Follow these steps to run the frontend locally:
+
+### 1. Prerequisites
+* Node.js installed
+* The **Backend Application** running on port `8080` (See backend repo)
+
+### 2. Installation
+
+# Clone the repository
+```
+git clone [https://github.com/Pavithra-824/Attendify-frontend.git](https://github.com/Pavithra-824/Attendify-Frontend.git) 
+``` 
+# Navigate to the project directory
+```
+cd Attendify-frontend
+```
+# Install dependencies
+```
+npm install
+```
+3. Running the App
+
+# Start the development server
+```
+npm run dev
+```
+The application will open at  ``` http://localhost:5173.```
+
+🔌 Backend Configuration
+This frontend is configured to communicate with a Spring Boot API at ```http://localhost:8080```. Ensure your backend allows CORS requests from port  ```5173```.
+
+👤 Author
+Pavithra K
+
+GitHub: https://github.com/Pavithra-824
+
+LinkedIn: [Pavithra K](https://www.linkedin.com/in/pavithra-k-248127263/)
